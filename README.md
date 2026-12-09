@@ -148,6 +148,4 @@ You can enable some debugging output using the `DEBUG` enviroment variable. Thro
 
 Simply run `npm test` or `yarn test`
 
-## License
 
-[MIT](LICENSE)
