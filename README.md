@@ -1,4 +1,4 @@
-
+# prism auth
 
 Quickly and easily obtain auth tokens to authenticate with Microsoft/Xbox/Minecraft/Mojang
 
